@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website architecture
+- Use TanStack Start file routes with server-rendered French content; keep this small lead-generation site in a shared landing component to avoid duplicated copy across entry URLs.
+- Quote requests open the user's chosen WhatsApp destination with an encoded message; do not report delivery before the visitor sends it in WhatsApp.
+- Use system fonts and one compressed WebP illustration to keep initial mobile transfer small.

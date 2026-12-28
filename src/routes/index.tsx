@@ -1,23 +1,14 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute } from '@tanstack/react-router';
+import { Landing } from '@/components/landing';
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
+export const Route = createFileRoute('/')({
+  head: () => ({ meta: [
+    { title: 'Forage d’eau à Abomey-Calavi : devis 2026 | Calavi Forage Pro' },
+    { name: 'description', content: 'Forage d’eau à Abomey-Calavi, Godomey, Akassato et Togba. Découvrez les étapes, les prix indicatifs 2026 et demandez votre devis gratuit sur WhatsApp.' },
+    { property: 'og:title', content: 'Calavi Forage Pro — De l’eau chez vous, un devis clair.' },
+    { property: 'og:description', content: 'Votre projet de forage à Abomey-Calavi. Maison, immeuble ou ferme : demandez un devis sur WhatsApp.' },
+    { property: 'og:type', content: 'website' },
+    { name: 'twitter:card', content: 'summary_large_image' },
+  ] }),
+  component: Landing,
 });
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}

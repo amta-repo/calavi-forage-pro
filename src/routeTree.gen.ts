@@ -10,33 +10,43 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ForageEauAbomeyCalaviRouteImport } from './routes/forage-eau-abomey-calavi'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ForageEauAbomeyCalaviRoute = ForageEauAbomeyCalaviRouteImport.update({
+  id: '/forage-eau-abomey-calavi',
+  path: '/forage-eau-abomey-calavi',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/forage-eau-abomey-calavi': typeof ForageEauAbomeyCalaviRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/forage-eau-abomey-calavi': typeof ForageEauAbomeyCalaviRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/forage-eau-abomey-calavi': typeof ForageEauAbomeyCalaviRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/forage-eau-abomey-calavi'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/forage-eau-abomey-calavi'
+  id: '__root__' | '/' | '/forage-eau-abomey-calavi'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ForageEauAbomeyCalaviRoute: typeof ForageEauAbomeyCalaviRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +58,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/forage-eau-abomey-calavi': {
+      id: '/forage-eau-abomey-calavi'
+      path: '/forage-eau-abomey-calavi'
+      fullPath: '/forage-eau-abomey-calavi'
+      preLoaderRoute: typeof ForageEauAbomeyCalaviRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ForageEauAbomeyCalaviRoute: ForageEauAbomeyCalaviRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
