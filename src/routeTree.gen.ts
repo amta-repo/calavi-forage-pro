@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ForageEauAbomeyCalaviRouteImport } from './routes/forage-eau-abomey-calavi'
+import { Route as GuideForageRouteImport } from './routes/guide-forage'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +23,40 @@ const ForageEauAbomeyCalaviRoute = ForageEauAbomeyCalaviRouteImport.update({
   path: '/forage-eau-abomey-calavi',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GuideForageRoute = GuideForageRouteImport.update({
+  id: '/guide-forage',
+  path: '/guide-forage',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/forage-eau-abomey-calavi': typeof ForageEauAbomeyCalaviRoute
+  '/guide-forage': typeof GuideForageRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/forage-eau-abomey-calavi': typeof ForageEauAbomeyCalaviRoute
+  '/guide-forage': typeof GuideForageRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/forage-eau-abomey-calavi': typeof ForageEauAbomeyCalaviRoute
+  '/guide-forage': typeof GuideForageRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/forage-eau-abomey-calavi'
+  fullPaths: '/' | '/forage-eau-abomey-calavi' | '/guide-forage'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/forage-eau-abomey-calavi'
-  id: '__root__' | '/' | '/forage-eau-abomey-calavi'
+  to: '/' | '/forage-eau-abomey-calavi' | '/guide-forage'
+  id: '__root__' | '/' | '/forage-eau-abomey-calavi' | '/guide-forage'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ForageEauAbomeyCalaviRoute: typeof ForageEauAbomeyCalaviRoute
+  GuideForageRoute: typeof GuideForageRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +75,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ForageEauAbomeyCalaviRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guide-forage': {
+      id: '/guide-forage'
+      path: '/guide-forage'
+      fullPath: '/guide-forage'
+      preLoaderRoute: typeof GuideForageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ForageEauAbomeyCalaviRoute: ForageEauAbomeyCalaviRoute,
+  GuideForageRoute: GuideForageRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

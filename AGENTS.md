@@ -33,3 +33,4 @@ use the editor.
 - Use TanStack Start file routes with server-rendered French content; keep this small lead-generation site in a shared landing component to avoid duplicated copy across entry URLs.
 - Quote requests open the user's chosen WhatsApp destination with an encoded message; do not report delivery before the visitor sends it in WhatsApp.
 - Use system fonts and one compressed WebP illustration to keep initial mobile transfer small.
+- Keep the finite French FAQ, areas and indicative price data in `src/lib/site-content.ts` so visible guidance and the enquiry assistant use the same facts; AI inference stays server-side on the Lovable AI Gateway.

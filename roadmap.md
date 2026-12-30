@@ -1,5 +1,6 @@
 # Current work
-- [x] Create the French landing page and mobile WhatsApp contact experience.
-- [x] Add price guide, service areas, FAQ, enquiry form, and LocalBusiness information.
-- [x] Check desktop/mobile behaviour and commit the website.
-- [x] Confirm the listed service capabilities with the owner.
+- [ ] Add a grounded French enquiry assistant and human WhatsApp handoff (chat choices pending).
+- [x] Improve premium presentation, factual guide content, metadata and AI-readable information.
+- [x] Verify the guide, mobile layout, search content and existing tests.
+- [ ] Verify the assistant and handoff after the owner chooses chat behaviour.
+- [ ] Add absolute canonical URLs and sitemap once the owner supplies a public address.

@@ -1,0 +1,15 @@
+# Calavi Forage Pro
+
+> Service de forage d’eau à Abomey-Calavi, Bénin. Informations générales en français et devis via WhatsApp au +229 01 91 13 46 72.
+
+## Pages publiques
+- [Accueil](/): Services, étapes, zones, estimations tierces et demande de devis.
+- [Guide du forage](/guide-forage): Questions fréquentes, potabilité, budget, préparation du devis et sources.
+
+## Faits et limites
+- Services confirmés : étude géophysique, forage et essais de pompage, pompes et châteaux d’eau, analyse de l’eau et entretien.
+- Zones : Abomey-Calavi, Akassato, Togba, Tankpè, Zopah, Godomey et Pahou. Pahou appartient à la commune de Ouidah.
+- Les prix sont des estimations tierces (Cafti Group, mai 2026, document fourni), non des tarifs de l’entreprise ; cette source n’a pas été vérifiée indépendamment.
+- La profondeur et le débit nécessitent une étude et des tests. Seule une analyse en laboratoire confirme la potabilité.
+- Aucun résultat de chantier, avis client ou garantie non documenté n’est présenté.
+- Le visiteur doit envoyer lui-même son message dans WhatsApp ; ouvrir le lien ne confirme aucune transmission.

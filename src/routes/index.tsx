@@ -8,7 +8,10 @@ export const Route = createFileRoute('/')({
     { property: 'og:title', content: 'Calavi Forage Pro — De l’eau chez vous, un devis clair.' },
     { property: 'og:description', content: 'Votre projet de forage à Abomey-Calavi. Maison, immeuble ou ferme : demandez un devis sur WhatsApp.' },
     { property: 'og:type', content: 'website' },
+    { property: 'og:locale', content: 'fr_BJ' },
+    { property: 'og:url', content: '/' },
+    { name: 'robots', content: 'index, follow, max-image-preview:large' },
     { name: 'twitter:card', content: 'summary_large_image' },
-  ] }),
+  ], links: [{ rel: 'canonical', href: '/' }] }),
   component: Landing,
 });

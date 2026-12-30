@@ -7,8 +7,8 @@ export const Route = createFileRoute('/forage-eau-abomey-calavi')({
     { property: 'og:title', content: 'Forage d’eau à Abomey-Calavi | Calavi Forage Pro' },
     { property: 'og:description', content: 'De l’eau chez vous, avec un devis clair. Découvrez nos repères pour votre forage et contactez-nous sur WhatsApp.' },
     { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: '/forage-eau-abomey-calavi' },
+    { property: 'og:url', content: '/' },
     { name: 'twitter:card', content: 'summary_large_image' },
-  ], links: [{ rel: 'canonical', href: '/forage-eau-abomey-calavi' }] }),
+  ], links: [{ rel: 'canonical', href: '/' }] }),
   component: Landing,
 });
